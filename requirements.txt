@@ -1,0 +1,32 @@
+# ══════════════════════════════════════════════════════
+#  TABLEAU DE BORD CLIMATIQUE — Dépendances Python
+# ══════════════════════════════════════════════════════
+#
+#  Installation (environnement virtuel recommandé) :
+#
+#      python -m venv .venv
+#      source .venv/bin/activate      # Linux / macOS
+#      .venv\Scripts\activate         # Windows
+#      pip install -r requirements.txt
+#
+#  Puis lancer :
+#      python app.py
+#  Ouvrir : http://127.0.0.1:8050
+# ══════════════════════════════════════════════════════
+
+# ── Core Dash & Plotly ────────────────────────────────
+dash>=2.17.0
+plotly>=5.22.0
+
+# ── Traitement des données ────────────────────────────
+pandas>=2.0.0
+numpy>=1.26.0
+
+# ── Données ERA5 réelles (fichiers .nc) ───────────────
+# Décommentez si vous utilisez load_real_data() :
+# xarray>=2024.2.0
+# netCDF4>=1.6.5
+# cftime>=1.6.0
+
+# ── Déploiement cloud (bonus) ─────────────────────────
+# gunicorn>=21.2.0
